@@ -1,0 +1,21 @@
+Root Digit Voice Studio
+Copyright © 2026 Root Digit. All rights reserved.
+
+Root Digit Voice Studio is free to download and use.
+
+You may not:
+  - sell, resell, rent or lease it, or include it in anything that is sold;
+  - reverse engineer, decompile or disassemble it, or try to extract its source code;
+  - modify it, or remove or change its name, logo, copyright or this notice.
+
+Root Digit Voice Studio, its source code, name, logo and icon are the property of
+Root Digit. Use is subject to the Root Digit Terms of Service:
+https://rootdigit.com/legal/terms
+
+The software is provided "as is", without warranty of any kind.
+
+Root Digit Voice Studio includes open-source components that remain under their
+own licenses (see THIRD-PARTY-NOTICES.md). Nothing in this notice limits the rights
+those licenses give you for those components.
+
+https://rootdigit.com
