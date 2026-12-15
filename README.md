@@ -1,6 +1,6 @@
 # Root Digit Voice Studio
 
-**Version 1.4.0** for Mac and Windows. Free to use. Product page: https://rootdigit.com/products/voice-studio
+**Version 1.4.1** for Mac and Windows. Free to use. Product page: https://rootdigit.com/products/voice-studio
 
 Clean up and master voice recordings in one click. Root Digit Voice Studio:
 
