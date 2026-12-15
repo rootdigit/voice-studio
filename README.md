@@ -12,9 +12,10 @@ Everything runs on your computer: nothing is uploaded.
 | | |
 |---|---|
 | **Mac** (Apple Silicon M1 or newer, macOS 14 or later) | [**Download for Mac**](https://github.com/rootdigit/voice-studio/releases/latest/download/Root-Digit-Voice-Studio-Mac.dmg) |
-| **Windows** (Windows 10 or 11, 64-bit) | [**Download for Windows**](https://github.com/rootdigit/voice-studio/releases/latest/download/Root-Digit-Voice-Studio-Windows.zip) |
+| **Windows** (Windows 10 or 11, 64-bit) | [**Download for Windows**](https://github.com/rootdigit/voice-studio/releases/latest/download/Root-Digit-Voice-Studio-Setup.exe) |
 
 These links always download the newest version. Earlier versions are on the [releases page](https://github.com/rootdigit/voice-studio/releases).
+Prefer not to install anything on Windows? Get the [portable version](https://github.com/rootdigit/voice-studio/releases/latest/download/Root-Digit-Voice-Studio-Windows.zip) (unzip and run).
 
 ## Install
 
@@ -22,10 +23,11 @@ These links always download the newest version. Earlier versions are on the [rel
 The first time you open it, macOS says it *could not verify* the app: click **Done**, open
 **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
 
-**Windows:** unzip the download, open the **Root Digit Voice Studio** folder and double-click
-**Root Digit Voice Studio.exe**. If Windows shows *"Windows protected your PC"*, click **More info**, then **Run anyway**.
+**Windows:** run **Root-Digit-Voice-Studio-Setup.exe**. If Windows shows *"Windows protected your PC"*, click
+**More info**, then **Run anyway**. Accept the license, and the app is installed with Start menu and Desktop
+shortcuts (no administrator rights needed). Uninstall it any time from **Settings → Apps**.
 
-No installation and no account needed.
+No account needed.
 
 ## License
 
