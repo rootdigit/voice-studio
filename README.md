@@ -1,11 +1,21 @@
 # Root Digit Voice Studio
 
-**Version 1.2.1** for Mac and Windows. Free to use. Product page: https://rootdigit.com/products/voice-studio
+**Version 1.4.0** for Mac and Windows. Free to use. Product page: https://rootdigit.com/products/voice-studio
 
-Clean up and master voice recordings in one click. Root Digit Voice Studio removes air, hiss and background noise
-without the "metallic" sound, brings far-away voices forward, and makes speech loud and clear. Trim your recording,
-add background music that dips by itself while people talk, and save in 12 audio and video formats.
-Everything runs on your computer: nothing is uploaded.
+Clean up and master voice recordings in one click. Root Digit Voice Studio:
+
+- **AI voice isolation:** removes wind, traffic, crowds, fans and air even while people talk, and keeps distant voices
+  audible
+- **Noise and hum removal:** gentle cleanup without the "metallic" sound; 50/60 Hz electrical hum is found and removed
+  automatically
+- **Podcast-quality voice:** brings far-away voices forward and makes speech loud and clear (Podcast -16 LUFS,
+  Standard -14 LUFS or Loud)
+- **One-click presets:** Podcast, Interview, Video, Voice-over, Phone call and Lecture
+- **Batch processing:** clean several recordings with the same settings and save them all into one folder
+- **Trim and tighten pauses**, and **background music** that dips by itself while people talk
+- **12 audio and video formats**, video with the picture kept
+
+Everything runs on your computer, the AI included: nothing is uploaded.
 
 ## Download
 
