@@ -11,16 +11,16 @@ Everything runs on your computer: nothing is uploaded.
 
 | | |
 |---|---|
-| **Mac** (Apple Silicon M1 or newer, macOS 14 or later) | [**Download for Mac**](https://github.com/rootdigit/voice-studio/releases/latest/download/Root-Digit-Voice-Studio-Mac.dmg) |
+| **Mac** (Apple Silicon M1 or newer, macOS 14 or later) | [**Download for Mac**](https://github.com/rootdigit/voice-studio/releases/latest/download/Root-Digit-Voice-Studio-Mac.zip) |
 | **Windows** (Windows 10 or 11, 64-bit) | [**Download for Windows**](https://github.com/rootdigit/voice-studio/releases/latest/download/Root-Digit-Voice-Studio-Setup.exe) |
 
 These links always download the newest version. Earlier versions are on the [releases page](https://github.com/rootdigit/voice-studio/releases).
-Prefer not to install anything on Windows? Get the [portable version](https://github.com/rootdigit/voice-studio/releases/latest/download/Root-Digit-Voice-Studio-Windows.zip) (unzip and run).
 
 ## Install
 
-**Mac:** open the downloaded `.dmg` and drag **Root Digit Voice Studio** into Applications (or run it from anywhere).
-The first time you open it, macOS says it *could not verify* the app: click **Done**, open
+**Mac:** the download gives you **Root Digit Voice Studio.app** (Safari unzips it by itself; otherwise double-click
+the zip). It's portable: keep it on the Desktop, in Applications or on a USB stick, and double-click to open.
+The first time, macOS says it *could not verify* the app: click **Done**, open
 **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
 
 **Windows:** run **Root-Digit-Voice-Studio-Setup.exe**. If Windows shows *"Windows protected your PC"*, click
