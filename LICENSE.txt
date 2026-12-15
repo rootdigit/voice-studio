@@ -1,21 +1,30 @@
 Root Digit Voice Studio
 Copyright © 2026 Root Digit. All rights reserved.
 
-Root Digit Voice Studio is free to download and use.
+Root Digit Voice Studio is free software, licensed by Root Digit Engineering
+("Root Digit") under the Root Digit Free Software Licence:
+https://rootdigit.com/legal/software-licence
 
-You may not:
-  - sell, resell, rent or lease it, or include it in anything that is sold;
-  - reverse engineer, decompile or disassemble it, or try to extract its source code;
-  - modify it, or remove or change its name, logo, copyright or this notice.
+That licence is the full agreement; this file is a short summary of it. By downloading,
+installing or using Root Digit Voice Studio you agree to that licence.
 
-Root Digit Voice Studio, its source code, name, logo and icon are the property of
-Root Digit. Use is subject to the Root Digit Terms of Service:
-https://rootdigit.com/legal/terms
+You may install it on devices you own or control and use it free of charge, for any
+lawful personal or commercial purpose. You may not:
+  - sell, resell, rent, lease or lend it, charge for it, or include it in anything
+    that is sold;
+  - modify or adapt it, or create works derived from it;
+  - distribute copies, or host the installers anywhere other than the official sources:
+    the product page https://rootdigit.com/products/voice-studio and the releases page
+    https://github.com/rootdigit/voice-studio/releases (please share the product page);
+  - decompile, disassemble or reverse engineer it, or try to extract its source code,
+    except where the law allows it;
+  - remove or change its copyright, trade mark, licence or other notices.
 
-The software is provided "as is", without warranty of any kind.
+Root Digit Voice Studio is provided free of charge, "as is", without warranty of any
+kind, as the licence explains.
 
-Root Digit Voice Studio includes open-source components that remain under their
-own licenses (see THIRD-PARTY-NOTICES.md). Nothing in this notice limits the rights
-those licenses give you for those components.
+It includes open-source components that remain under their own licences. Their notices
+are in THIRD-PARTY-NOTICES.md, supplied with the app (in the app: Notices). Nothing in
+the licence limits the rights those open-source licences give you for those components.
 
-https://rootdigit.com
+https://rootdigit.com/products/voice-studio
