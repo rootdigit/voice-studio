@@ -1,6 +1,6 @@
 # Root Digit Voice Studio
 
-**Version 1.7.0** for Mac and Windows. Free to use. Product page: https://rootdigit.com/products/voice-studio
+**Version 1.8.0** for Mac and Windows. Free to use. Product page: https://rootdigit.com/products/voice-studio
 
 Clean up and master voice recordings in one click. Root Digit Voice Studio:
 
@@ -13,7 +13,8 @@ Clean up and master voice recordings in one click. Root Digit Voice Studio:
 - **One-click presets:** Podcast, Interview, Video, Voice-over, Phone call and Lecture
 - **Batch processing:** clean several recordings with the same settings and save them all into one folder
 - **Trim, split and delete:** trim the start and end, zoom in, right-click to split, and delete any part from the
-  middle; drag the gap it leaves shut, or keep it as silence (for a video, the picture is cut at exactly the same points)
+  middle; drag the gap it leaves shut, or keep it as silence, with soft, natural-sounding joins (for a video, the
+  picture is cut at exactly the same points)
 - **Tighten long pauses**, and **background music** that dips by itself while people talk
 - **12 audio and video formats**, video with the picture kept
 
@@ -55,4 +56,4 @@ than the files.
 The open-source components it includes, and their licences, are listed in
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). The same notices come with the app (in the app: **Notices**).
 
-© 2026 [Root Digit](https://rootdigit.com). All rights reserved.
+© 2026 [Root Digit Ltd](https://rootdigit.com). All rights reserved.

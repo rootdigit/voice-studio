@@ -1,5 +1,5 @@
 Root Digit Voice Studio
-Copyright © 2026 Root Digit. All rights reserved.
+Copyright © 2026 Root Digit Ltd. All rights reserved.
 
 Root Digit Voice Studio is free software, licensed by Root Digit Engineering
 ("Root Digit") under the Root Digit Free Software Licence:

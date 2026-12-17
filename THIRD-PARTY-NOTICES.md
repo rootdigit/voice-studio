@@ -1,6 +1,6 @@
 # Third-party software in Root Digit Voice Studio
 
-Root Digit Voice Studio is © 2026 Root Digit and licensed under the
+Root Digit Voice Studio is © 2026 Root Digit Ltd and licensed under the
 [Root Digit Free Software Licence](https://rootdigit.com/legal/software-licence). It includes the open-source
 components below, each under its own licence. Those licences apply to the components only, not to Root Digit Voice
 Studio itself, and nothing in the Free Software Licence limits the rights they give you for those components.
